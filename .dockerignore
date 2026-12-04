@@ -1,0 +1,16 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+# Test fixtures are large and are not needed at runtime. The snapshots alone
+# are several hundred kilobytes of recorded mainnet responses.
+testdata/
+**/testdata/
+
+.github/
+bin/
+dist/
+docs/
+*.md
+!README.md
+
+coverage.out
+coverage.html
+*.log
